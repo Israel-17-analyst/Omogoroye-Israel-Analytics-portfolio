@@ -1,2 +1,2 @@
-# Omogoroye-Israel-Analytics-portfolio
+# israel-data-portfolio
 Projects
